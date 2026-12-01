@@ -8,5 +8,6 @@ description = "A collection of Julia packages for cosmological simulation analys
 6579406a-6dd7-4184-8517-ba945250c43d = { name = "CosmoReaderBase", path = "C/CosmoReaderBase" }
 b031420d-871e-4e9c-8878-33bec386257e = { name = "FastUnitfulOperations", path = "F/FastUnitfulOperations" }
 b2fead7a-f6ae-4e5b-9c3d-9b85ace3042d = { name = "CosmoParticles", path = "C/CosmoParticles" }
+c1561d54-c8fd-4b62-8cbe-9518d79986bf = { name = "LHaloTreeReader", path = "L/LHaloTreeReader" }
 eda9f0af-900b-4f2d-a1d9-5f44a50464b2 = { name = "MergerTreeInterface", path = "M/MergerTreeInterface" }
 f453d4ec-1e54-4ca6-8e37-2101cbe022c0 = { name = "CosmoParticleUtils", path = "C/CosmoParticleUtils" }

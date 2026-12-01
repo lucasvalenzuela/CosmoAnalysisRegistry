@@ -1,0 +1,3 @@
+name = "LHaloTreeReader"
+uuid = "c1561d54-c8fd-4b62-8cbe-9518d79986bf"
+repo = "https://github.com/lucasvalenzuela/LHaloTreeReader.jl.git"
