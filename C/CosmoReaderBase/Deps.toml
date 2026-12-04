@@ -6,3 +6,6 @@ Unitful = "1986cc42-f94f-5a68-af5c-568840ba703d"
 
 ["0.4-0"]
 MergerTreeInterface = "eda9f0af-900b-4f2d-a1d9-5f44a50464b2"
+
+["0.5-0"]
+StaticArraysCore = "1e83bf80-4336-4d27-bf5d-d5a4f845583c"
