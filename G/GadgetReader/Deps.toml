@@ -19,3 +19,7 @@ Mmap = "a63ad114-7e13-5084-954f-fe012c677804"
 
 ["0.6.1-0"]
 CodecZlib = "944b1d66-785c-5afd-91f1-9de20f533193"
+
+["0.6.2-0"]
+Logging = "56ddb016-857b-54e1-b83d-db4d58db5568"
+PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
